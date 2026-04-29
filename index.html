@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>测试网页</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      background: #f4f7fb;
+      color: #1f2937;
+    }
+
+    main {
+      width: min(90vw, 520px);
+      padding: 32px;
+      border-radius: 8px;
+      background: #ffffff;
+      box-shadow: 0 12px 32px rgba(31, 41, 55, 0.12);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 32px;
+    }
+
+    p {
+      margin: 0 0 24px;
+      line-height: 1.6;
+      color: #4b5563;
+    }
+
+    button {
+      border: 0;
+      border-radius: 6px;
+      padding: 10px 18px;
+      font-size: 16px;
+      color: #ffffff;
+      background: #2563eb;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    #message {
+      margin-top: 18px;
+      font-weight: 700;
+      color: #047857;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>测试网页</h1>
+    <p>这是一个最简单的 HTML 测试页面，可以用来确认浏览器是否正常打开本地网页。</p>
+    <button id="testButton" type="button">点我测试</button>
+    <div id="message" aria-live="polite"></div>
+  </main>
+
+  <script>
+    const button = document.getElementById("testButton");
+    const message = document.getElementById("message");
+
+    button.addEventListener("click", () => {
+      message.textContent = "按钮点击成功，页面运行正常。";
+    });
+  </script>
+</body>
+</html>
